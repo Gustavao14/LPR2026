@@ -1,5 +1,5 @@
 ﻿using System;
-struck passagem
+struct passagem
 {
     public string origem;
     public string destino;
