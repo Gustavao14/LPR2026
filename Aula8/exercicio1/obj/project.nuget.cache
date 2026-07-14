@@ -1,3 +1,4 @@
+<<<<<<<< HEAD:Aula8/exercicio1/obj/project.nuget.cache
 {
   "version": 2,
   "dgSpecHash": "i7IeEojZubM=",
@@ -5,4 +6,13 @@
   "projectFilePath": "C:\\Users\\Alunos\\Downloads\\LPR2026\\Aula8\\exercicio1\\exercicio1.csproj",
   "expectedPackageFiles": [],
   "logs": []
+========
+{
+  "version": 2,
+  "dgSpecHash": "WByPTYTHTjE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Alunos\\Downloads\\LPR2026\\Aula7\\exercicioqueeraa4mastroquei\\exercicioqueeraa4mastroquei.csproj",
+  "expectedPackageFiles": [],
+  "logs": []
+>>>>>>>> 687c3ffffa187c25a43bf10e96c20b44f6a975a3:Aula7/exercicioqueeraa4mastroquei/obj/project.nuget.cache
 }

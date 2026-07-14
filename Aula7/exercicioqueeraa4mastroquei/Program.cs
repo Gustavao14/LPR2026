@@ -35,9 +35,9 @@ class Program
        Console.WriteLine("Digite a nota dos 10 alunos:");
        for (int i = 0; i < 10; i++)
         {
-            Console.Write($"notas de{alunos[i]}:");
+            Console.Write($"notas de{alunos(i)}");
             nota[i] = int.Parse(Console.ReadLine()); // o int.Parse converte de texto para número
-            soma += nota[i];
+            soma += nota(i);
         }
         for (int i = 0; i < 10; i++)
         {
