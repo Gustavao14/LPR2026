@@ -1,0 +1,15 @@
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\bin\Debug\net9.0\exercicio1.exe
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\bin\Debug\net9.0\exercicio1.deps.json
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\bin\Debug\net9.0\exercicio1.runtimeconfig.json
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\bin\Debug\net9.0\exercicio1.dll
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\bin\Debug\net9.0\exercicio1.pdb
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.AssemblyInfoInputs.cache
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.AssemblyInfo.cs
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.csproj.CoreCompileInputs.cache
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.sourcelink.json
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.dll
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\refint\exercicio1.dll
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.pdb
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\exercicio1.genruntimeconfig.cache
+C:\Users\Alunos\Downloads\LPR2026\Aula8\exercicio1\obj\Debug\net9.0\ref\exercicio1.dll
