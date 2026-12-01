@@ -1,0 +1,14 @@
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\bin\Debug\net10.0\atividade6.exe
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\bin\Debug\net10.0\atividade6.deps.json
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\bin\Debug\net10.0\atividade6.runtimeconfig.json
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\bin\Debug\net10.0\atividade6.dll
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\bin\Debug\net10.0\atividade6.pdb
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\atividade6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\atividade6.AssemblyInfoInputs.cache
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\atividade6.AssemblyInfo.cs
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\atividade6.csproj.CoreCompileInputs.cache
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\atividade6.dll
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\refint\atividade6.dll
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\atividade6.pdb
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\atividade6.genruntimeconfig.cache
+C:\Users\Alunos\Downloads\LPR2026Gustavo-main\LPR2026-main\Aula10\atividade6\obj\Debug\net10.0\ref\atividade6.dll
